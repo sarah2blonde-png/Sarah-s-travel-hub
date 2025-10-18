@@ -1,0 +1,15 @@
+
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:#fefcf8;color:#111}
+.topbar{background:linear-gradient(90deg,#f6e9de,#dfe6fb);padding:18px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.topbar h1{margin:0;font-size:22px;letter-spacing:.5px}
+.subtitle{margin:6px 0 0;font-size:14px;color:#444}
+.app-wrap{display:flex;flex-direction:column;max-width:720px;margin:20px auto;background:#fff;border-radius:12px;padding:12px;box-shadow:0 6px 30px rgba(20,20,30,.06);overflow:hidden}
+.search-section{display:flex;margin-bottom:12px}
+.search-section input{flex:1;padding:12px;border-radius:10px;border:1px solid #ddd;font-size:15px}
+.search-section button{margin-left:8px;padding:0 14px;border-radius:10px;border:none;background:#0b63d8;color:#fff;font-weight:600}
+.results{list-style:none;padding:0;margin:0}
+.results li{margin:10px 0;padding:10px;border:1px solid #eee;border-radius:8px;background:#f9f9f9}
+.footnote{text-align:center;padding:12px;color:#666;font-size:13px}
+a{color:#0b63d8;text-decoration:none}
+a:hover{text-decoration:underline}
